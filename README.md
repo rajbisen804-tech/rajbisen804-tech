@@ -1,281 +1,59 @@
-
-<!-- =========================================================
-     RAJ BISEN | GITHUB PROFILE PORTFOLIO
-     Theme: Soft Rose / Blush | Compact | Developer Portfolio
-========================================================== -->
-
-<div align="center">
-
-<table width="100%" bgcolor="#F8E9EA" style="border: none;">
+<!--
+RAJ BISEN | Resume-style GitHub Profile
+Repository: rajbisen804-tech/rajbisen804-tech
+Keep raj-intro-small.gif in the repository root.
+--><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FCE7EC,50:F8DDE4,100:FCE7EC&height=135&section=header&text=RAJ%20BISEN&fontSize=56&fontColor=542B38&fontAlignY=43&desc=AI%2FML%20STUDENT%20%20%7C%20%20FULL%20STACK%20DEVELOPER&descSize=15&descColor=704653&descAlignY=72&animation=fadeIn" alt="Raj Bisen"/><a href="https://github.com/rajbisen804-tech"><img src="https://img.shields.io/badge/GitHub-Profile-29252A?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/raj-bisen-928178339/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://leetcode.com/u/ji1b1ASQls/"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
+</div><table>
 <tr>
-<td width="68%" align="left" valign="middle">
+<td width="66%" valign="middle">Hey 👋 I'm Raj
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=9F4257&center=false&vCenter=true&width=470&lines=AI%2FML+Student;Full+Stack+Developer;Building+useful+technology" alt="Animated role"/>AI/ML student and developer interested in building intelligent, accessible and practical software.
 
-<h1>RAJ BISEN</h1>
-
-<h3>AI/ML ENGINEER · FULL STACK DEVELOPER</h3>
-
-<p>
-Building intelligent, accessible and impactful software.
-</p>
-
-<p>
-<a href="https://github.com/rajbisen804-tech">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-7952B3?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FULL%20STACK-247A82?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BUILDING%20REAL%20PRODUCTS-C66B83?style=for-the-badge"/>
-</p>
-
-<p>
-<a href="https://github.com/rajbisen804-tech?tab=repositories">
-<strong>EXPLORE PROJECTS ↗</strong>
-</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/rajbisen804-tech">
-<strong>LET'S CONNECT ↗</strong>
-</a>
-</p>
-
-</td>
-
-<td width="32%" align="center" valign="middle">
-
-<img
-src="https://raw.githubusercontent.com/rajbisen804-tech/rajbisen804-tech/main/raj-intro-small.gif"
-width="230"
-alt="Raj Bisen animated introduction"
-/>
-
-<sub>Curious mind · Builder's mindset</sub>
-
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-Student-9F4257?style=flat-square"/>
+<img src="https://img.shields.io/badge/Full%20Stack-Developer-247A82?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Real%20World%20Products-7952B3?style=flat-square"/></td>
+<td width="34%" align="center" valign="middle"><img src="./raj-intro-small.gif" width="190" alt="Raj animated greeting"/><sub>Learn · Build · Innovate</sub>
 </td>
 </tr>
-</table>
-
-</div>
-
-<br/>
-
-<!-- ================= WHAT I BUILD ================= -->
-
-<h2 align="center">✦ WHAT I BUILD</h2>
-
-<table width="100%">
+</table>PROFILE
+<table>
 <tr>
-<td width="50%" bgcolor="#FCEDEF">
-
-<h3>🤖 AI & MACHINE LEARNING</h3>
-
-Python · Deep Learning · NLP · Computer Vision · GenAI
-
-</td>
-<td width="50%" bgcolor="#EDF3FF">
-
-<h3>💻 FULL STACK</h3>
-
-React · Next.js · FastAPI · Flask · PostgreSQL
-
-</td>
+<td><b>Role</b></td>
+<td>AI/ML Student · Full Stack Developer</td>
 </tr>
 <tr>
-<td width="50%" bgcolor="#F0F8F3">
-
-<h3>♿ ACCESSIBLE TECH</h3>
-
-Screen Readers · OCR · Voice Interfaces · Inclusive UX
-
-</td>
-<td width="50%" bgcolor="#F5F0FF">
-
-<h3>⚡ ENGINEERING</h3>
-
-DSA · System Design · APIs · Problem Solving
-
-</td>
+<td><b>Interests</b></td>
+<td>Generative AI · Machine Learning · Computer Vision · Web Development</td>
 </tr>
-</table>
-
-<!-- ================= FEATURED PROJECTS ================= -->
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table width="100%">
 <tr>
-<td width="50%" valign="top" bgcolor="#FCEDEF">
-
-<h3>♿ DRISHTI</h3>
-
-**Accessible Examination Platform**
-
-AI-powered examination experience for visually impaired learners.
-
-- 🎙️ Voice assistant & screen reader
-- 📄 OCR and document reading
-- 🎧 Voice answer submission
-- 🖐️ Hands-free navigation
-
-<img src="https://img.shields.io/badge/AI%2FML-7952B3?style=flat-square"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-
-<br/>
-
-<a href="https://github.com/rajbisen804-tech/DRISHTII">
-<img src="https://img.shields.io/badge/EXPLORE%20DRISHTI-9F4257?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top" bgcolor="#EDF3FF">
-
-<h3>🌱 AGRI-SMART AI</h3>
-
-**Precision Farming Assistant**
-
-AI-based agriculture solution for smarter farming decisions.
-
-- 🌾 Crop recommendation
-- 🔬 Plant disease detection
-- 🧪 Fertilizer optimization
-- 🤖 AI agricultural advisor
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/ML-7952B3?style=flat-square"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-247A82?style=flat-square"/>
-
-<br/>
-
-<a href="https://github.com/rajbisen804-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-477A91?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
+<td><b>Building</b></td>
+<td>Accessible products · AI-powered applications</td>
 </tr>
+</table>TECHNICAL SKILLS
+Area	Technologies
+Languages	
+AI / ML	
+Frontend	
+Backend	
+Database & Tools	
 
-<tr>
-<td width="50%" valign="top" bgcolor="#F0F8F3">
 
-<h3>🌍 EcoDeadline AI</h3>
+SELECTED PROJECTS
+<div align="center"><a href="https://github.com/rajbisen804-tech/DRISHTII"><img src="https://img.shields.io/badge/♿%20DRISHTI-Accessible%20Examination%20Platform-9F4257?style=for-the-badge"/></a>
 
-**Carbon-Aware Cloud Scheduler**
+<a href="https://github.com/rajbisen804-tech?tab=repositories"><img src="https://img.shields.io/badge/🌱%20AGRI--SMART%20AI-Precision%20Farming-388E65?style=for-the-badge"/></a>
 
-A sustainability-focused multi-cloud scheduling concept.
+<a href="https://github.com/rajbisen804-tech?tab=repositories"><img src="https://img.shields.io/badge/🌍%20EcoDeadline%20AI-Carbon--Aware%20Cloud-247A82?style=for-the-badge"/></a>
 
-- ⚡ Deadline-aware scheduling
-- 🌱 Carbon-aware decisions
-- ☁️ Multi-cloud optimization
+<a href="https://github.com/rajbisen804-tech?tab=repositories"><img src="https://img.shields.io/badge/🛒%20AlphaStore-Full%20Stack%20E--Commerce-7952B3?style=for-the-badge"/></a>
+</div>GITHUB ANALYTICS
+<div align="center"><img height="160" src="https://github-readme-stats.vercel.app/api?username=rajbisen804-tech&show_icons=true&hide_border=true&bg_color=FFF7F8&title_color=9F4257&icon_color=C66B83&text_color=59434A&rank_icon=github" alt="GitHub stats"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajbisen804-tech&layout=compact&hide_border=true&bg_color=FFF7F8&title_color=9F4257&text_color=59434A&langs_count=6" alt="Top languages"/>
 
-<img src="https://img.shields.io/badge/Cloud-247A82?style=flat-square"/>
-<img src="https://img.shields.io/badge/Sustainable%20Tech-388E65?style=flat-square"/>
 
-<br/>
+<img width="75%" src="https://streak-stats.demolab.com?user=rajbisen804-tech&hide_border=true&background=FFF7F8&ring=9F4257&fire=C66B83&currStreakLabel=9F4257&sideLabels=704653&currStreakNum=542B38&sideNums=542B38&dates=9B7B83" alt="Contribution streak"/></div>CONTRIBUTION ACTIVITY
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajbisen804-tech&bg_color=FFF7F8&color=704653&line=C66B83&point=9F4257&area=true&hide_border=true" alt="Contribution activity"/><img width="100%" src="https://raw.githubusercontent.com/rajbisen804-tech/rajbisen804-tech/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"/></div><div align="center">BUILD · LEARN · INNOVATE · CREATE IMPACT
 
-<a href="https://github.com/rajbisen804-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-388E65?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top" bgcolor="#F5F0FF">
-
-<h3>🛒 AlphaStore</h3>
-
-**Full Stack E-Commerce**
-
-E-commerce application developed during an internship.
-
-- 🛍️ Product management
-- 📱 Responsive interface
-- 🔗 Backend integration
-- ⚙️ Shopping workflows
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-<br/>
-
-<a href="https://github.com/rajbisen804-tech?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-7952B3?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<!-- ================= TECH STACK ================= -->
-
-<h2 align="center">⚡ TECHNOLOGY STACK</h2>
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css&theme=light"/>
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=light"/>
-
-**BACKEND & DATABASE**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,postgres,mysql,sqlite&theme=light"/>
-
-**AI / ML & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,vscode,docker&theme=light"/>
-
-</div>
-
-<!-- ================= GITHUB STATS ================= -->
-
-<h2 align="center">📊 GITHUB OVERVIEW</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajbisen804-tech&show_icons=true&hide_border=true&bg_color=FFF5F5&title_color=9F4257&icon_color=C66B83&text_color=59434A&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajbisen804-tech&layout=compact&hide_border=true&bg_color=FFF5F5&title_color=9F4257&text_color=59434A"/>
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajbisen804-tech&bg_color=FFF5F5&color=9F4257&line=C66B83&point=7952B3&area=true&hide_border=true"/>
-
-</div>
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<h2 align="center">🐍 CONTRIBUTION JOURNEY</h2>
-
-<div align="center">
-
-<img width="95%" src="https://raw.githubusercontent.com/rajbisen804-tech/rajbisen804-tech/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
-
-</div>
-
-<!-- ================= CURRENT FOCUS ================= -->
-
-<h2 align="center">🎯 CURRENT FOCUS</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-ADVANCED%20AI%20%26%20ML-7952B3?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-FULL%20STACK%20ENGINEERING-247A82?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-ACCESSIBLE%20TECHNOLOGY-388E65?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/04-SYSTEM%20DESIGN-C66B83?style=for-the-badge"/>
-
-<br/><br/>
-
-*Learn deeply. Build consistently. Create meaningful impact.*
-
-<br/>
-
-<a href="https://github.com/rajbisen804-tech">
-<img src="https://img.shields.io/badge/FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**BUILD · LEARN · INNOVATE · CREATE IMPACT**
-
+<a href="https://github.com/rajbisen804-tech"><img src="https://img.shields.io/badge/Explore%20my%20work-GitHub-29252A?style=for-the-badge&logo=github&logoColor=white"/></a>
 </div>
