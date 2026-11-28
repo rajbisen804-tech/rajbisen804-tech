@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <b>🚀 Full Stack Developer | 🧩 Problem Solver | 💻 Tech Enthusiast</b>
 </p>
 
 ---
@@ -17,15 +15,9 @@
 <h3 align="center"> 🤝 Connect With Me </h3>
 
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://leetcode.com" target="_blank">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:rajbisen804@gmail.com">
-    <img src="https://shields.io" />
-  </a>
+  <a href="https://linkedin.com" target="_blank"><b>🔗 LinkedIn</b></a> &nbsp;|&nbsp;
+  <a href="https://leetcode.com" target="_blank"><b>💻 LeetCode</b></a> &nbsp;|&nbsp;
+  <a href="mailto:rajbisen804@gmail.com"><b>📧 Email</b></a>
 </p>
 
 ---
@@ -33,11 +25,10 @@
 <h3 align="center"> 🛠️ Tools of Trade (Tech Stack) </h3>
 
 <p align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://githubusercontent.com" alt="java" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="python" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="git" width="40" height="40"/>
 </p>
