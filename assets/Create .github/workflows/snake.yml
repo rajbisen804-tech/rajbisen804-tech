@@ -1,10 +1,12 @@
-name: Generate Contribution Snake
+name: Generate contribution snake
 
 on:
   schedule:
     - cron: "0 0 * * *"
-
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -12,17 +14,15 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: Platane/snk@v3
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
         with:
           github_user_name: rajbisen804-tech
           outputs: |
             dist/github-contribution-grid-snake.svg
 
-      - name: Publish snake
+      - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
